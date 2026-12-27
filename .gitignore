@@ -1,0 +1,15 @@
+# Dépendances
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environnement
+.env
+.env.*
+
+# Système / éditeurs
+.DS_Store
+.vscode/
+.idea/
